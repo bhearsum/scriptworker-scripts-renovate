@@ -1563,6 +1563,7 @@ dependencies = [
     { name = "proto-plus" },
     { name = "protobuf" },
 ]
+sdist = { url = "https://files.pythonhosted.org/packages/f3/a1/992092b4fe263f644886b271f3ed3ebc2d941edfb97399ffc8108561c775/google_cloud_artifact_registry-1.19.0.tar.gz", hash = "sha256:415032dbd0733ddf443b84432a8de4899aa4b6ea641960c98ddf2feb1d749a91", size = 313457, upload-time = "2026-01-15T13:15:48.939Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/b5/f1/5233af8b664d8a67586e4f89123fa64ff9806dae6eac54386315120d8edc/google_cloud_artifact_registry-1.19.0-py3-none-any.whl", hash = "sha256:1136294fad38d01285bbd4dd104fe4f2ba4b6bbcfef5c6dcc7a072ebe9d48842", size = 248884, upload-time = "2026-01-09T14:53:01.591Z" },
 ]
@@ -2058,7 +2059,7 @@ requires-dist = [
     { name = "mozilla-version" },
     { name = "scriptworker" },
     { name = "scriptworker-client", editable = "scriptworker_client" },
-    { name = "taskcluster", specifier = "<91" },
+    { name = "taskcluster", specifier = "<97" },
     { name = "yarl" },
 ]
 
@@ -4106,7 +4107,7 @@ wheels = [
 
 [[package]]
 name = "taskcluster"
-version = "90.0.5"
+version = "96.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -4117,9 +4118,9 @@ dependencies = [
     { name = "slugid" },
     { name = "taskcluster-urls" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7a/9a/f28142083e024bce75ebbc6ac5de0b3ce8a0b5989c83493a172718fde986/taskcluster-90.0.5.tar.gz", hash = "sha256:3529b62d05b3a869669e7c128cf46849de6641d50d598e8ce81cd4ed7ba756f6", size = 129199, upload-time = "2025-10-08T13:55:23.916Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/29/a7/3ec47580bce75a29426da243e35eb84376d23bffd119e9a125264e1fd218/taskcluster-96.4.0.tar.gz", hash = "sha256:e600e38b0b485e876c1f6fa09393074874c34512d40495575bee8e8d752ba71a", size = 254596, upload-time = "2026-02-12T14:24:32.246Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/31/4c/7c4473080e9e74666e49fa3477f601d7188bb6bd1db68ec5e4c875829505/taskcluster-90.0.5-py3-none-any.whl", hash = "sha256:d4ca28ffa391fbd2f6553b5c390a606a01748ba12791ad90675efd65b734a3c7", size = 147341, upload-time = "2025-10-08T13:55:21.866Z" },
+    { url = "https://files.pythonhosted.org/packages/8e/5d/226491ee55477e4120541bce59b6f851658800704d14e1bac8dd3d64ed92/taskcluster-96.4.0-py3-none-any.whl", hash = "sha256:be4e52807ca4722c32374a33f8ce6c1f3bb35fe80a2b433e3e6b936a3e786aa2", size = 150772, upload-time = "2026-02-12T14:24:33.484Z" },
 ]
 
 [[package]]
